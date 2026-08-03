@@ -1,5 +1,5 @@
 
-# Software-Engineer-Coding-Interviews
+# Awesome-Senior-Engineer-Algorithms-Review
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
@@ -17,10 +17,10 @@
 ---
 
 <!-- TOC --><a name="1-system-design-interview"></a>
-# 1. System Design Interview
+# 1. System Design Review
 
 <!-- TOC --><a name="bytebytego-genaimlmodern-system-design-interview"></a>
-## ByteByteGo - GenAI/ML/Modern System Design Interview
+## ByteByteGo - GenAI/ML/Modern System Design Review
 
 
 > [System Design Interview, An Insider's Guide, Second Edition - by Alex Xu, 2020](https://www.amazon.com/System-Design-Interview-insiders-Second/dp/B08CMF2CQF) | [__PDF Notes-Chinese__](https://github.com/junfanz1/Quant-Books-Notes/blob/main/System%20Design/Notes%20on%20System%20Design.pdf)
@@ -36,7 +36,7 @@
 </div>
 
 <!-- TOC --><a name="educative-genaimodern-system-design-interview"></a>
-## Educative - GenAI/Modern System Design Interview
+## Educative - GenAI/Modern System Design Review
 
 > [Educative - Grokking System Design Interview](https://www.educative.io/verify-certificate/B86jYxWPP3JhA8lAZw0B2Mhr92YjJNmG5Ty) | [__PDF Notes__](https://github.com/junfanz1/CS-Online-Course-Notes/blob/main/Grokking%20the%20System%20Design%20Interview/Grokking%20the%20System%20Design%20Interview.pdf) | [__Markdown Notes__](https://github.com/junfanz1/CS-Online-Course-Notes/blob/main/Grokking%20the%20System%20Design%20Interview/Grokking%20the%20System%20Design%20Interview.md)
 
@@ -46,7 +46,7 @@
 
 
 <!-- TOC --><a name="2-coding-interview"></a>
-# 2. Coding Interview
+# 2. Coding Review
 
 > [Coding Interview Patterns: Nail Your Next Coding Interview - by Alex Xu, Shaun Gunawardane, 2024](https://www.amazon.com/Coding-Interview-Patterns-Nail-Your/dp/1736049135) | [__Markdown Notes__](https://github.com/junfanz1/Coding-Interview-Practices/blob/main/Coding%20Interview%20Patterns:%20Nail%20Your%20Next%20Coding%20Interview/Coding%20Interview%20Patterns,%20Alex%20Xu.md) | [__Bonus PDF of the Book__](https://github.com/junfanz1/Coding-Interview-Practices/blob/main/Coding%20Interview%20Patterns%3A%20Nail%20Your%20Next%20Coding%20Interview/Bonus_Pdf.pdf)
 
