@@ -99,5 +99,5 @@ Kaggle Notes
 <!-- TOC --><a name="star-history"></a>
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=junfanz1/Coding-Interview-Practices&type=Date)](https://star-history.com/#junfanz1/Coding-Interview-Practices&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=junfanz1/Coding-Interview-Practices&type=Date)](https://star-history.dera.page/#junfanz1/Coding-Interview-Practices&Date)
 
